@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="SU Camp">
+  <rect width="32" height="32" rx="8" fill="#1d4534"/>
+  <path d="M6 24.5 16 8l10 16.5" fill="none" stroke="#f3ecdf" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M16 24.5V15" stroke="#f0d7a2" stroke-width="2" stroke-linecap="round"/>
+</svg>

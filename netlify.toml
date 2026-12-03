@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Leave VITE_API_BASE_URL unset in the Netlify UI for the sample-data demo.
+# Set it to the camp API origin when a live server should back the site.
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
